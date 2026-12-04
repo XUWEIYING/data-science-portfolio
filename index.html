@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Xu Weiying's data science portfolio: reproducible analysis, visual storytelling and machine learning across housing, gaming and education datasets.">
+  <meta name="theme-color" content="#eef3f3">
+  <title>Xu Weiying — Data Science Portfolio</title>
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Xu Weiying portfolio home">
+        <span class="brand-mark" aria-hidden="true">XW</span>
+        <span>Data Science Portfolio</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#approach">Approach</a>
+        <a href="#about">About</a>
+        <a class="nav-github" href="https://github.com/XUWEIYING" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="overline">Xu Weiying · University of Macau</p>
+        <h1 id="hero-title">Evidence first.<br><em>Always readable.</em></h1>
+        <p class="hero-intro">I turn complex datasets into clear research questions, reproducible analysis and visuals that respect uncertainty.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="https://github.com/XUWEIYING" target="_blank" rel="noopener noreferrer">View GitHub profile <span aria-hidden="true">↗</span></a>
+        </div>
+        <dl class="hero-stats" aria-label="Portfolio summary">
+          <div><dt>3</dt><dd>documented projects</dd></div>
+          <div><dt>244k</dt><dd>largest raw dataset</dd></div>
+          <div><dt>14</dt><dd>HDB outputs verified</dd></div>
+        </dl>
+      </div>
+      <a class="hero-visual" href="#hdb-resale-analysis" aria-label="Jump to the HDB resale price project">
+        <img src="./assets/hdb-trends.webp" alt="Three-month rolling median HDB resale prices per square metre for five flat types from 2017 to 2026" width="1800" height="907">
+        <span class="figure-caption"><strong>Featured analysis</strong> Singapore HDB resale prices · 2017–2026</span>
+      </a>
+    </section>
+
+    <section class="projects container" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <p class="section-index">Selected work / 2026</p>
+        <h2 id="projects-title">Three datasets.<br>Three different questions.</h2>
+        <p>Each project links its question, method, evidence and limitations to a public, reproducible GitHub repository.</p>
+      </div>
+
+      <article class="project project-featured" id="hdb-resale-analysis">
+        <div class="project-copy">
+          <p class="project-meta">Semester project · Team of six</p>
+          <h3>Singapore HDB<br>resale prices</h3>
+          <p class="project-question">How do location, flat type, floor area, remaining lease and time relate to resale prices?</p>
+          <ul class="finding-list">
+            <li><strong>2.25×</strong> difference between the highest and lowest displayed town medians for four-room flats.</li>
+            <li><strong>r = −0.056</strong> between floor area and total price within four-room flats—a very weak linear association.</li>
+            <li><strong>243,687</strong> cleaned transaction rows, with grouped summaries and rolling time-series outputs.</li>
+          </ul>
+          <p class="role-note"><strong>My role:</strong> Team Coordinator &amp; Project Tracker, coordinating meetings, task sequencing and progress checks. All figures are team outputs.</p>
+          <div class="tag-list" aria-label="Tools used"><span>Python</span><span>pandas</span><span>Seaborn</span><span>Time series</span></div>
+          <a class="repo-link" href="https://github.com/XUWEIYING/hdb-resale-price-analysis" target="_blank" rel="noopener noreferrer">Open project repository <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="project-evidence">
+          <a class="image-frame" href="./assets/hdb-towns.webp" target="_blank" rel="noopener" aria-label="Open full-size HDB town comparison chart">
+            <img src="./assets/hdb-towns.webp" alt="Ranked median price per square metre for four-room HDB flats across Singapore towns in 2024 and 2025" loading="lazy" width="1800" height="1511">
+          </a>
+          <details>
+            <summary>Read the interpretation and another figure</summary>
+            <div class="details-content">
+              <p>Median total price rises across flat types, but within four-room flats floor area alone explains little of the total-price variation. Lease-band medians are non-monotonic, and nominal trends are influenced by transaction composition.</p>
+              <img src="./assets/hdb-floor-area.webp" alt="Scatter plot of four-room floor area against total resale price, showing a nearly flat fitted line" loading="lazy" width="1800" height="1155">
+              <p class="caption">Full-sample Pearson coefficient; a fixed sample of up to 8,000 observations is used for display.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <article class="project" id="steam-review-analysis">
+        <div class="project-copy">
+          <p class="project-meta">Assignment 01 · Pair project</p>
+          <h3>Steam positive<br>review analysis</h3>
+          <p class="project-question">Are price, popularity, ownership, genre or playtime strongly associated with positive Steam reviews?</p>
+          <ul class="finding-list">
+            <li><strong>13,219</strong> games met the ≥50-review threshold for the main scatter plots.</li>
+            <li><strong>|ρ| ≤ 0.031</strong> for all four numeric factors, indicating no strong monotonic association in this extract.</li>
+            <li><strong>50,000</strong> source rows are documented in a compact, reproducible working extract.</li>
+          </ul>
+          <p class="role-note"><strong>My role:</strong> Project Coordinator and Progress Tracker in a pair project with Liu Jiayi. The result is an honest null finding rather than an overstated driver.</p>
+          <div class="tag-list" aria-label="Tools used"><span>Python</span><span>EDA</span><span>Spearman</span><span>Matplotlib</span></div>
+          <a class="repo-link" href="https://github.com/XUWEIYING/steam-review-analysis" target="_blank" rel="noopener noreferrer">Open Assignment 01 repository <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="project-evidence">
+          <a class="image-frame" href="./assets/steam-correlation.webp" target="_blank" rel="noopener" aria-label="Open full-size Steam Spearman correlation heatmap">
+            <img src="./assets/steam-correlation.webp" alt="Spearman correlation heatmap for Steam price, owners, review count, playtime and positive review percentage" loading="lazy" width="1800" height="1412">
+          </a>
+          <details>
+            <summary>See the four factor comparisons</summary>
+            <div class="details-content">
+              <img src="./assets/steam-factors.webp" alt="Four scatter plots comparing Steam price, total reviews, estimated owners and playtime with positive review percentage" loading="lazy" width="1800" height="1490">
+              <p class="caption">Log and symlog scales reveal skew while preserving zero values. Display points use a fixed random sample; correlations use complete cases.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <article class="project" id="student-performance-analysis">
+        <div class="project-copy">
+          <p class="project-meta">Assignment 02 · Pair project</p>
+          <h3>Student academic<br>performance</h3>
+          <p class="project-question">Which study, attendance and background factors are associated with exam performance?</p>
+          <ul class="finding-list">
+            <li><strong>r = 0.581</strong> for attendance and exam score; hours studied follows at r = 0.445.</li>
+            <li><strong>R² = 0.650</strong> for a Random Forest on 1,322 held-out records, compared with −0.007 for a median baseline.</li>
+            <li><strong>7,607</strong> records across two included education datasets support behaviour and background comparisons.</li>
+          </ul>
+          <p class="role-note"><strong>My role:</strong> Project Coordinator and Progress Tracker in a pair project with Liu Jiayi. Model results are predictive associations, not evidence of causation.</p>
+          <div class="tag-list" aria-label="Tools used"><span>scikit-learn</span><span>Random Forest</span><span>EDA</span><span>Evaluation</span></div>
+          <a class="repo-link" href="https://github.com/XUWEIYING/student-performance-analysis" target="_blank" rel="noopener noreferrer">Open Assignment 02 repository <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="project-evidence">
+          <a class="image-frame" href="./assets/student-feature-importance.webp" target="_blank" rel="noopener" aria-label="Open full-size student performance feature importance chart">
+            <img src="./assets/student-feature-importance.webp" alt="Top twenty Random Forest feature importances, with attendance and hours studied ranked highest" loading="lazy" width="1800" height="1239">
+          </a>
+          <details>
+            <summary>Inspect the regression scatter plots</summary>
+            <div class="details-content">
+              <img src="./assets/student-scatter-plots.webp" alt="Four regression scatter plots for hours studied, attendance, sleep hours and previous scores against exam score" loading="lazy" width="1800" height="1275">
+              <p class="caption">The main dataset is educational/synthetic. One train/test split is shown; repeated validation is the next improvement.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+    </section>
+
+    <section class="approach" id="approach" aria-labelledby="approach-title">
+      <div class="container approach-grid">
+        <div>
+          <p class="section-index">How I work</p>
+          <h2 id="approach-title">A result is only useful when another person can inspect it.</h2>
+        </div>
+        <div class="approach-list">
+          <section>
+            <h3>Prepare with provenance</h3>
+            <p>Source links, raw-row counts, missing-value checks, duplicate rules and derived-variable definitions accompany the analysis.</p>
+          </section>
+          <section>
+            <h3>Visualise for the question</h3>
+            <p>Medians for skewed prices, zero-based bars, continuous time axes and disclosed sampling keep each chart tied to its claim.</p>
+          </section>
+          <section>
+            <h3>Verify and qualify</h3>
+            <p>Runnable scripts, saved result tables and explicit limitations make it easier to reproduce findings without overstating causality.</p>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="about container" id="about" aria-labelledby="about-title">
+      <div class="about-intro">
+        <p class="section-index">About me</p>
+        <h2 id="about-title">Xu Weiying <span>徐玮滢</span></h2>
+        <p>Data Science postgraduate student at the University of Macau, interested in exploratory analysis, data visualisation and applied machine learning.</p>
+      </div>
+      <div class="skills">
+        <h3>Technical toolkit</h3>
+        <dl>
+          <div><dt>Analysis</dt><dd>Python · pandas · NumPy · descriptive statistics</dd></div>
+          <div><dt>Visualisation</dt><dd>Matplotlib · Seaborn · visual storytelling</dd></div>
+          <div><dt>Modelling</dt><dd>scikit-learn · correlation · regression · evaluation</dd></div>
+          <div><dt>Workflow</dt><dd>Jupyter · Git · GitHub · project coordination</dd></div>
+        </dl>
+        <p class="next-step"><strong>Next:</strong> strengthen uncertainty estimates, cross-validation and multivariable models, then turn one project into an interactive public dashboard.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Prepared for CISC7204 Data Science and Data Visualization.</p>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
