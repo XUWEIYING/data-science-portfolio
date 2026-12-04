@@ -30,5 +30,6 @@ Verified on 4 December 2026.
 
 ## Public release verification
 
-- [ ] The portfolio website and all three project repositories return successful anonymous public responses.
-- [ ] The public website contains the expected portfolio identity and current project content.
+- [x] The portfolio website and all three project repositories return successful anonymous public responses.
+- [x] The public website contains the expected portfolio identity and current project content.
+- [x] A real-browser check of the public website passed with HTTP 200, seven loaded images, working navigation and expandable figures, and no console errors, page errors, failed requests or HTTP error responses.
